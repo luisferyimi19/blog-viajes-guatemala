@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema de Diseño — Ruta Chapina</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .sd-seccion { margin-bottom: 64px; }
+  .sd-titulo { border-bottom: 3px solid var(--c-acento); display: inline-block; padding-bottom: 8px; margin-bottom: 32px; }
+  .sd-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; }
+  .swatch { border-radius: 16px; overflow: hidden; box-shadow: var(--sombra-card); background: #fff; }
+  .swatch .color { height: 110px; }
+  .swatch .datos { padding: 14px 16px; font-size: 13px; }
+  .swatch .datos b { display: block; font-size: 14px; color: var(--c-oscuro); }
+  .muestra { background: #fff; border-radius: 16px; padding: 32px; box-shadow: var(--sombra-card); margin-bottom: 16px; }
+  .etiqueta-tipo { font-size: 12px; color: var(--c-texto-suave); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 6px; font-family: var(--f-cuerpo); font-weight: 600; }
+  .fila-botones { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+  .esp { background: rgba(14,124,91,.15); border: 1px dashed var(--c-primario); border-radius: 6px; display: inline-block; }
+  .fila-esp { display: flex; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
+  .fila-esp > div { text-align: center; font-size: 12px; color: var(--c-texto-suave); }
+</style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="contenedor navbar-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icono">▲</div>
+      <div class="logo-texto">Ruta<span>Chapina</span></div>
+    </a>
+    <span style="font-weight:600;color:var(--c-texto-suave);">Sistema de Diseño · v1.0</span>
+  </div>
+</header>
+
+<section class="seccion">
+  <div class="contenedor">
+
+    <div style="margin-bottom:64px;">
+      <span class="kicker" style="display:inline-block;background:var(--c-acento);color:var(--c-oscuro);font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:6px 16px;border-radius:999px;margin-bottom:16px;">Paso 1 · Identidad visual</span>
+      <h1>Sistema de Diseño</h1>
+      <p style="font-size:18px;color:var(--c-texto-suave);max-width:640px;">Fundamentos visuales del blog <b>Ruta Chapina</b>. Paleta inspirada en la naturaleza y los textiles de Guatemala: jade, atardecer volcánico y tierra.</p>
+    </div>
+
+    <!-- PALETA -->
+    <div class="sd-seccion">
+      <h2 class="sd-titulo">01 · Paleta de colores</h2>
+      <div class="sd-grid">
+        <div class="swatch"><div class="color" style="background:#0E7C5B;"></div><div class="datos"><b>Jade — Primario</b>#0E7C5B · Botones, enlaces, marca</div></div>
+        <div class="swatch"><div class="color" style="background:#0A5C44;"></div><div class="datos"><b>Jade Oscuro</b>#0A5C44 · Hover de botones</div></div>
+        <div class="swatch"><div class="color" style="background:#F2A03D;"></div><div class="datos"><b>Atardecer — Acento</b>#F2A03D · CTAs, etiquetas</div></div>
+        <div class="swatch"><div class="color" style="background:#C75146;"></div><div class="datos"><b>Terracota</b>#C75146 · Detalles, avatares</div></div>
+        <div class="swatch"><div class="color" style="background:#14231D;"></div><div class="datos"><b>Selva — Oscuro</b>#14231D · Footer, titulares</div></div>
+        <div class="swatch"><div class="color" style="background:#FAF7F2;border-bottom:1px solid #E8E2D8;"></div><div class="datos"><b>Crema — Fondo</b>#FAF7F2 · Fondo general</div></div>
+        <div class="swatch"><div class="color" style="background:#FFFFFF;border-bottom:1px solid #E8E2D8;"></div><div class="datos"><b>Blanco — Superficie</b>#FFFFFF · Cards, paneles</div></div>
+        <div class="swatch"><div class="color" style="background:#6E7A74;"></div><div class="datos"><b>Texto suave</b>#6E7A74 · Metadatos, extractos</div></div>
+      </div>
+    </div>
+
+    <!-- TIPOGRAFÍA -->
+    <div class="sd-seccion">
+      <h2 class="sd-titulo">02 · Tipografía</h2>
+      <div class="muestra">
+        <div class="etiqueta-tipo">Títulos — Playfair Display (Serif)</div>
+        <h1 style="margin-bottom:12px;">H1 · Descubre Guatemala — 56px / 800</h1>
+        <h2 style="margin-bottom:12px;">H2 · Destinos populares — 36px / 700</h2>
+        <h3>H3 · Título de tarjeta — 22px / 700</h3>
+      </div>
+      <div class="muestra">
+        <div class="etiqueta-tipo">Contenido — Inter (Sans-serif)</div>
+        <p style="font-size:17px;margin-bottom:8px;">Párrafo de artículo — 17px / 400 / interlineado 1.8. Guías, rutas e historias reales para explorar volcanes, lagos y selvas.</p>
+        <p style="font-size:14.5px;color:var(--c-texto-suave);margin-bottom:8px;">Texto secundario — 14.5px / 400 · Extractos de tarjetas y descripciones.</p>
+        <p style="font-size:13px;color:var(--c-texto-suave);">Metadatos — 13px / 400 · Autor, fecha y tiempo de lectura.</p>
+      </div>
+    </div>
+
+    <!-- BOTONES -->
+    <div class="sd-seccion">
+      <h2 class="sd-titulo">03 · Botones</h2>
+      <div class="muestra">
+        <div class="etiqueta-tipo">Estilo pill · radio 999px · padding 14×32 · Inter 600</div>
+        <div class="fila-botones">
+          <button class="btn btn-primario">Primario</button>
+          <button class="btn btn-secundario">Secundario</button>
+          <button class="btn btn-acento">Acento / CTA</button>
+          <button class="btn btn-claro" style="box-shadow:var(--sombra-card);">Claro (sobre foto)</button>
+          <button class="btn btn-primario btn-sm">Pequeño</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARDS -->
+    <div class="sd-seccion">
+      <h2 class="sd-titulo">04 · Tarjetas (Cards)</h2>
+      <div class="etiqueta-tipo" style="margin-bottom:16px;">Radio 16px · Sombra suave 0 6 24 rgba(20,35,29,.10) · Imagen 200px + tag + título + extracto + meta</div>
+      <div class="grid-posts" style="grid-template-columns:repeat(3,1fr);">
+        <article class="card">
+          <div class="card-img img-volcan"><span class="card-tag">Aventura</span></div>
+          <div class="card-cuerpo">
+            <h3>Componente Card / Artículo</h3>
+            <p>Extracto de dos líneas que resume el contenido del artículo del blog.</p>
+            <div class="card-meta"><span>👤 Autor</span><span>· Fecha</span><a class="leer" href="#">Leer →</a></div>
+          </div>
+        </article>
+        <a href="#" class="cat-card img-lago" style="height:auto;min-height:180px;"><div><h3>Card / Categoría</h3><span>14 artículos</span></div></a>
+        <div class="panel" style="padding:24px;">
+          <h3 style="margin-bottom:12px;">Card / Panel de formulario</h3>
+          <div class="campo"><label>Input de texto</label><input class="input" placeholder="Placeholder..."></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ESPACIADO -->
+    <div class="sd-seccion">
+      <h2 class="sd-titulo">05 · Espaciado (escala 8px)</h2>
+      <div class="muestra">
+        <div class="fila-esp">
+          <div><span class="esp" style="width:8px;height:8px;"></span><br>8</div>
+          <div><span class="esp" style="width:16px;height:16px;"></span><br>16</div>
+          <div><span class="esp" style="width:24px;height:24px;"></span><br>24</div>
+          <div><span class="esp" style="width:32px;height:32px;"></span><br>32</div>
+          <div><span class="esp" style="width:48px;height:48px;"></span><br>48</div>
+          <div><span class="esp" style="width:64px;height:64px;"></span><br>64</div>
+          <div><span class="esp" style="width:96px;height:96px;"></span><br>96</div>
+        </div>
+        <p style="font-size:14px;color:var(--c-texto-suave);margin-top:16px;">8: interno mínimo · 16: entre elementos · 24: padding de cards · 32: gap de grids · 48–64: entre secciones · 96: hero y footer.</p>
+      </div>
+    </div>
+
+    <!-- ICONOGRAFÍA -->
+    <div class="sd-seccion">
+      <h2 class="sd-titulo">06 · Iconografía y redes</h2>
+      <div class="muestra">
+        <div class="fila-botones">
+          <span style="font-size:24px;">📍 ✉️ 📞 🕐 👤 📅 ⏱ 🌋 ▲</span>
+          <span class="red-social" style="background:var(--c-oscuro);color:#fff;">ⓕ</span>
+          <span class="red-social" style="background:var(--c-oscuro);color:#fff;">◉</span>
+          <span class="red-social" style="background:var(--c-oscuro);color:#fff;">▶</span>
+          <span class="red-social" style="background:var(--c-oscuro);color:#fff;">♪</span>
+        </div>
+        <p style="font-size:14px;color:var(--c-texto-suave);margin-top:16px;">Iconos de línea simple. Redes sociales en círculos de 40px. En Figma se recomienda la librería de iconos <b>Lucide</b> o <b>Feather</b>.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
